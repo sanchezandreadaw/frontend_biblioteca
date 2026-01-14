@@ -1,0 +1,29 @@
+<div class="container libros-container">
+    @if(libros.length > 0) {
+    <h1 class="text-center section-title">Libros que he pedido prestados 📚</h1>
+    <div class="row justify-content-center">
+        @for(libro of libros; track $index){
+        <div class="col-lg-5 mb-3">
+            <div class="card shadow-sm compact-card">
+                <div class="card-body d-flex flex-column align-items-center">
+                    <i class="bi bi-book card-icon"></i>
+                    <h5 class="card-title book-title text-center mt-2">{{libro.titulo}}</h5>
+                    <p class="book-author text-center">{{libro.autor}} ✍🏼️</p>
+                </div>
+                <div class="card-footer compact-footer text-center">
+                    <small><span>Publicado:</span> {{libro.fecha_publicacion | date: 'dd/MM/yyyy'}} ✒️</small><br>
+                    <small><span>Prestado:</span> {{libro.fecha_prestamo | date : 'dd/MM/yyyy'}} 📅</small><br>
+                    <small><span>Devolver antes del:</span> {{libro.fecha_max_devolucion | date: 'dd/MM/yyyy'}}
+                        ⏰</small>
+                </div>
+            </div>
+        </div>
+        }
+    </div>
+    }@else {
+    <div class="no-books-card text-center">
+        <h2>No has pedido prestado ningún libro aún 📚</h2>
+        <p>Cuando pidas prestado un libro, aparecerá aquí.</p>
+    </div>
+    }
+</div>

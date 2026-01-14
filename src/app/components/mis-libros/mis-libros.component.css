@@ -1,0 +1,86 @@
+.libros-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: rgba(243, 244, 246, 1);
+    margin-bottom: 1.5rem;
+}
+
+
+.compact-card {
+    border-radius: 1rem;
+    background-color: rgba(17, 24, 39, 0.9);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.compact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(139, 92, 246, 0.3);
+}
+
+
+.card-icon {
+    font-size: 2rem;
+    color: rgba(167, 139, 250, 0.7);
+}
+
+.book-title {
+    color: rgba(243, 244, 246, 1);
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.book-author {
+    color: rgba(156, 163, 175, 1);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Footer de fechas */
+.compact-footer {
+    background-color: rgba(31, 41, 55, 0.8);
+    border-top: 1px solid rgba(55, 65, 81, 1);
+    border-radius: 0 0 1rem 1rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+    color: rgba(243, 244, 246, 0.85);
+}
+
+.compact-footer span {
+    font-weight: 600;
+    color: rgba(167, 139, 250, 1);
+}
+
+.no-books-card {
+    max-width: 550px;
+    margin: 3rem auto;
+    background: rgba(17, 24, 39, 0.95);
+    border-radius: 1rem;
+    padding: 2rem 1.5rem;
+    color: rgba(243, 244, 246, 1);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.no-books-card i {
+    font-size: 3rem;
+    color: rgba(167, 139, 250, 0.7);
+    margin-bottom: 1rem;
+}
+
+.no-books-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.no-books-card p {
+    color: rgba(156, 163, 175, 1);
+    font-size: 0.95rem;
+}

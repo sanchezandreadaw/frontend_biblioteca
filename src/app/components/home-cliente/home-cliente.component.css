@@ -1,0 +1,82 @@
+.container {
+    color: #e5e7eb;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.welcome {
+    background: #111827;
+    color: #f9fafb;
+
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.custom-card {
+    background: #111827;
+    border: none;
+    border-radius: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: #e5e7eb;
+
+}
+
+.custom-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.card-title {
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #f9fafb;
+
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #d1d5db;
+
+}
+
+.log-out-card {
+    display: block !important;
+    margin: auto;
+    max-width: 660px;
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-custom {
+    background-color: #2563eb;
+    color: #f9fafb;
+}
+
+.btn-clave {
+    background-color: #BD61A6;
+    color: #f9fafb;
+}
+
+.btn-ver-libros {
+    background-color: #711FFF;
+    color: #f9fafb;
+}
+
+.btn-catalogo {
+    background-color: #B76689;
+    color: #f9fafb;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    color: #f9fafb;
+}

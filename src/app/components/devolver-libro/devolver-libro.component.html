@@ -1,0 +1,22 @@
+<div class="form-container">
+    <h2 class="title">Devolución de libros</h2>
+
+    <form class="form" (ngSubmit)="onSubmit(devolverForm)" #devolverForm="ngForm">
+        <div class="input-group">
+            <label for="titulo">Título del libro:</label>
+            <div class="input-wrapper">
+                <span class="icon">📚</span>
+                <input type="text" id="titulo" name="titulo" [(ngModel)]="user_form.titulo" required
+                    placeholder="Introduce el título del libro" />
+            </div>
+        </div>
+
+
+        <input type="hidden" name="id_usuario" [value]="idUsuario" required />
+
+
+        <button class="sign" type="submit" [disabled]="devolverForm.invalid">
+            Devolver Libro
+        </button>
+    </form>
+</div>

@@ -1,0 +1,34 @@
+<div class="container">
+    @if (librosDisponibles.length == 0) {
+    <div class="mensaje-vacio">
+        <p>¡Lo sentimos, no queda ningún libro disponible para solicitar su préstamo!</p>
+    </div>
+    } @else {
+    <h1 class="text-center lead">Libros disponibles para préstamo</h1>
+    <table class="tabla-libros">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Fecha de publicación</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (libro of librosDisponibles; track $index) {
+            <tr>
+                <td>{{ libro.titulo }}</td>
+                <td>{{ libro.autor }}</td>
+                <td>{{ libro.fecha_publicacion | date: 'dd/MM/yyyy'}}</td>
+                <td>
+                    <button class="btn btn-dark" [routerLink]="['/pedir_libro', libro.titulo]">
+                        Solicitar
+                    </button>
+                </td>
+
+            </tr>
+            }
+        </tbody>
+    </table>
+    }
+</div>

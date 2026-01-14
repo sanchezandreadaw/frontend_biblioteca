@@ -1,0 +1,21 @@
+<div class="form-container">
+    <h2 class="title">Préstamo de libros</h2>
+
+    <form class="form" (ngSubmit)="onSubmit(pedidoForm)" #pedidoForm="ngForm">
+        <div class="input-group">
+            <label for="titulo">Título del libro:</label>
+            <div class="input-wrapper">
+                <span class="icon">📖</span>
+                <input type="text" id="titulo" name="titulo" [(ngModel)]="user_form.titulo" ngModel required
+                    placeholder="Introduce el título del libro" />
+            </div>
+        </div>
+
+
+        <input type="hidden" name="id_usuario" [value]="id" required>
+
+
+        <button class="sign" type="submit" [disabled]="pedidoForm.invalid">
+            Pedir Libro
+        </button>
+    </form>

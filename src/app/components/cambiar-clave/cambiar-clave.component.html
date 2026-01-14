@@ -1,0 +1,28 @@
+<div class="form-container">
+    <h2 class="title">Cambio de clave</h2>
+
+    <form class="form" (ngSubmit)="onSubmit(claveForm)" #claveForm="ngForm">
+
+        <div class="input-group">
+            <label for="nuevaClave">Nueva Clave:</label>
+            <div class="input-wrapper">
+                <span class="icon">🔑</span>
+                <input type="password" id="nuevaClave" name="nuevaClave" [(ngModel)]="user_form.nuevaClave" required
+                    placeholder="Introduce la nueva clave" />
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="confirmarClave">Confirmar Nueva Clave:</label>
+            <div class="input-wrapper">
+                <span class="icon">🔒</span>
+                <input type="password" id="confirmarClave" name="confirmarClave" [(ngModel)]="user_form.confirmarClave"
+                    required placeholder="Confirma la nueva clave" />
+            </div>
+        </div>
+
+        <button class="sign" type="submit" [disabled]="!claveForm.valid">
+            Cambiar Clave
+        </button>
+    </form>
+</div>

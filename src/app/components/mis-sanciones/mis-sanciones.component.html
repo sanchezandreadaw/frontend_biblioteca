@@ -1,0 +1,14 @@
+<div class="container">
+    @if(fecha_fin_penalizacion == null || fecha_actual > fecha_fin_penalizacion) {
+    <div class="no-sanciones-card text-center">
+        <h2>¡Enhorabuena 🏆, no tienes ninguna penalización!</h2>
+        <p>Cuando tengas una penalización, aparecerá aquí.</p>
+    </div>
+    }@else {
+    <div class="sanciones-card text-center">
+        <h2>Has sido penalizado/a por devolver un libro fuera de plazo.</h2>
+        <p> Tu penalización termina el día : {{ fecha_fin_penalizacion | date:'dd/MM/yyyy' }}</p>
+
+    </div>
+    }
+</div>
