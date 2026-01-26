@@ -1,27 +1,63 @@
-# FrontBiblioteca
+🔍 BibliotecaAgathaChristie
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.0.
+Descripción general
 
-## Development server
+BibliotecaAgathaChristie es un sistema de gestión bibliotecaria con backend en Spring Boot y frontend en Angular, orientado a la gestión de usuarios, préstamos, devoluciones y penalizaciones.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+El proyecto pone el foco en una lógica de negocio , validaciones y control de estados.
 
-## Code scaffolding
+Funcionalidades principales
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Gestión completa de usuarios:
 
-## Build
+- Alta, modificación y eliminación
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Autenticación de credenciales
 
-## Running unit tests
+- Cambio y recuperación de contraseña
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Gestión de libros:
 
-## Running end-to-end tests
+- Préstamos
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Devoluciones
 
-## Further help
+- Control de disponibilidad
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Reglas de negocio:
+
+- Límite de libros prestados
+
+- Fechas máximas de devolución
+
+- Penalizaciones automáticas por retrasos
+
+- Despenalización controlada
+
+Lógica de negocio destacada
+
+- Validaciones avanzadas con excepciones personalizadas
+
+- Gestión de estados de usuario y libro
+
+- Control de fechas y penalizaciones
+
+Separación clara de responsabilidades
+
+Backend robusto orientado a reglas reales
+
+Tecnologías utilizadas:
+
+- Java
+
+- Spring Boot
+
+- Spring Security
+
+- Angular
+
+- JPA / Hibernate
+
+- BCrypt
+
+- Base de datos relacional
